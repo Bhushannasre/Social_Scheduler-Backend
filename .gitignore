@@ -1,4 +1,15 @@
+# Dependencies & builds
+node_modules/
+dist/
+*.tsbuildinfo
+
+# Secrets - never commit these
 .env
 .env.*
 !.env.example
-node_modules/
+
+# OS / editor
+.DS_Store
+Thumbs.db
+.vscode/
+*.log
