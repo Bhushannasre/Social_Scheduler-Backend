@@ -4,7 +4,7 @@ Create, schedule and auto-publish posts to X, LinkedIn, Facebook and Instagram f
 AI writes captions in your chosen tone (one tailored version per platform), generates images,
 and a background scheduler publishes on time.
 
-**Live demo:** https://<your-app>.vercel.app · **API:** https://<your-api>.onrender.com/api/health
+**Live demo:** https://socialscheduler-frontend-eta.vercel.app · **API health:** https://p01--socialscheduler--vbkgvgdj7dwz.code.run/api/health
 
 ## Features
 - **AI Composer**: Gemini 2.5 Flash writes posts in 10 tones; platform-aware mode writes a separate
