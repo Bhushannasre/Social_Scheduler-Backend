@@ -33,10 +33,13 @@ npm run server              # http://localhost:8000
 ```
 Production: `npm run build`, then `npm start` (runs `dist/server.js`).
 
-## Deploy on Render
-New → **Blueprint** → pick this repo (it reads `render.yaml`). Or create a Web Service with
-build `npm ci && npm run build`, start `npm start`, health check path `/api/health`.
-Set `CLIENT_URL` to the frontend URL (comma-separate several). Don't set `PORT` or `NODE_ENV`.
+## Deploy on Northflank (free Sandbox, always on)
+Create a project, then **Create service → Combined service** → pick this repo, branch `main`.
+Build option: **Dockerfile** (in the repo root). Port `8000` is detected from the Dockerfile; make it **public**.
+Add the runtime variables from `.env.example`, with `CLIENT_URL` set to the frontend URL (comma-separate several).
+Optional health check: HTTP `GET /api/health` on port 8000.
+
+`render.yaml` is also included if you'd rather use Render.
 
 ## Tests
 `npm run test:api` runs 15 integration checks against a running server. It refuses to run
